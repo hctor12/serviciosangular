@@ -1,0 +1,10 @@
+<div>
+  <h1 style="color: blue">Api Personas StandAlone!!!</h1>
+  @if (personas.length > 0) {
+  <ul class="list-group">
+    @for (person of personas; track $index) {
+    <li class="list-group-item">{{ person.Nombre }}, {{ person.Email }}</li>
+    }
+  </ul>
+  }
+</div>
